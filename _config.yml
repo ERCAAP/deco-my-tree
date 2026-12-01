@@ -1,0 +1,9 @@
+title: "Deco My Tree guide"
+description: "How the online Christmas tree with friends' messages works, written by the maker of decomytree.link."
+theme: jekyll-theme-cayman
+lang: en
+url: "https://ercaap.github.io"
+baseurl: "/deco-my-tree"
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
