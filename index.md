@@ -1,6 +1,11 @@
 ---
 title: "Deco My Tree: how the online Christmas tree with friends' messages works"
 description: "A plain guide to Deco My Tree by the person who makes decomytree.link: how the tree works, where your link is, whether it is free and safe, and what to do when it won't open."
+lang: en
+image: /images/01-friends-decorate-860.webp
+image_alt: "A Christmas tree on Deco My Tree full of gifts from friends"
+date_published: "2026-12-01"
+last_modified_at: "2026-12-02"
 ---
 
 # Deco My Tree: how the online Christmas tree with friends' messages works
@@ -32,7 +37,7 @@ Your link is decomytree.link/send-message?tree= followed by an 8-character code.
 
 ## Is Deco My Tree free?
 
-For the parts most people use, yes. Making a tree, sharing it and sending gifts cost nothing, for you and for your friends. A few extras, like glowing ornaments and an ad-free tree, are paid.
+For the parts most people use, yes. Making a tree, sharing it and sending gifts cost nothing, for you and for your friends.
 
 ## Do you need the Deco My Tree app?
 
@@ -40,9 +45,7 @@ There is one for iPhone and one for Android, and both sign in to the same tree a
 
 ## Is it safe?
 
-Only the tree's owner reads the notes and sees who sent each gift. Anyone else who opens the link sees the tree and how many gifts it has, and that's all. A friend who wants to stay a mystery can turn on Hide my name, and the gift shows up as "🔒 Secret". The owner can report or delete any note and block the sender. One honest detail: if the owner has Pro, a gift sent from the website can come with a rough hint, like the city or the type of device, but never a name.
-
-![A wrapped gift on Deco My Tree that opens on December 25](images/04-gifts-open-on-christmas-860.webp)
+Only the tree's owner reads the notes and sees who sent each gift. Anyone else who opens the link sees the tree and how many gifts it has, and that's all. A friend who wants to stay a mystery can turn on Hide my name, and the gift shows up as "🔒 Secret". The owner can report or delete any note and block the sender. One honest detail: on some trees, a gift sent from the website can come with a rough hint for the owner, like the city or the type of device, but never a name.
 
 ## Why is Deco My Tree not working?
 
@@ -63,6 +66,16 @@ There are birthday trees too, which open on the day you pick, and Valentine's tr
 
 ![Birthday and Valentine's trees on Deco My Tree](images/06-birthday-and-valentines-860.webp)
 
-Want your own? Make a tree at [decomytree.link](https://decomytree.link/). It takes about a minute.
+## More Christmas ideas
 
-*Written by the maker of decomytree.link.*
+A few more pages on this site, written the same way:
+
+- [Christmas group chat names, games and ideas](christmas-group-chat-names.md), with a note swap the whole chat can join
+- [Christmas messages for friends far away](christmas-messages-for-friends-far-away.md), from short lines to longer notes
+- [Friendsmas ideas](friendsmas-ideas.md): a December party with the people you chose
+- [Christmas morning traditions](christmas-morning-traditions.md) worth starting this year
+- In Japanese: [遠距離のクリスマス](ja/enkyori-christmas.md), [友達とのクリスマス](ja/tomodachi-christmas.md) and [世界のクリスマス](ja/sekai-no-christmas.md)
+
+Want your own? Make a tree on Deco My Tree ([decomytree.link](https://decomytree.link/)). It takes about a minute.
+
+*Written by Ömer Ercan, the maker of decomytree.link.*

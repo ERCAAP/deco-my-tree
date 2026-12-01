@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+{%- assign lang = page.lang | default: site.lang | default: "en" -%}
+{%- assign t = site.data.nav[lang] | default: site.data.nav.en -%}
+{%- assign canonical = page.url | absolute_url %}
+<html lang="{{ lang }}">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ page.title | escape }}{{ t.title_suffix | escape }}</title>
+    <meta name="description" content="{{ page.description | strip | escape }}">
+    <meta name="author" content="Ömer Ercan">
+    <link rel="canonical" href="{{ canonical }}">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="{{ t.name | escape }}">
+    <meta property="og:locale" content="{{ t.og_locale }}">
+    <meta property="og:title" content="{{ page.title | escape }}">
+    <meta property="og:description" content="{{ page.description | strip | escape }}">
+    <meta property="og:url" content="{{ canonical }}">
+{%- if page.image %}
+    <meta property="og:image" content="{{ page.image | absolute_url }}">
+    <meta property="og:image:alt" content="{{ page.image_alt | escape }}">
+{%- endif %}
+{%- if page.date_published %}
+    <meta property="article:published_time" content="{{ page.date_published }}">
+{%- endif %}
+{%- if page.last_modified_at %}
+    <meta property="article:modified_time" content="{{ page.last_modified_at }}">
+{%- endif %}
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="{{ page.title | escape }}">
+    <meta name="twitter:description" content="{{ page.description | strip | escape }}">
+{%- if page.image %}
+    <meta name="twitter:image" content="{{ page.image | absolute_url }}">
+    <meta name="twitter:image:alt" content="{{ page.image_alt | escape }}">
+{%- endif %}
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": {{ page.title | jsonify }},
+      "description": {{ page.description | strip | jsonify }},
+      "inLanguage": {{ lang | jsonify }},
+      "url": {{ canonical | jsonify }},
+      "mainEntityOfPage": {"@type": "WebPage", "@id": {{ canonical | jsonify }}},
+{%- if page.image %}
+      "image": {{ page.image | absolute_url | jsonify }},
+{%- endif %}
+{%- if page.date_published %}
+      "datePublished": {{ page.date_published | jsonify }},
+{%- endif %}
+{%- if page.last_modified_at %}
+      "dateModified": {{ page.last_modified_at | jsonify }},
+{%- endif %}
+      "author": {"@type": "Person", "name": "Ömer Ercan", "url": "https://decomytree.link/about"},
+{%- if page.topic %}
+      "about": {"@type": "Thing", "name": {{ page.topic | jsonify }}},
+      "mentions": {"@type": "WebSite", "name": "Deco My Tree", "url": "https://decomytree.link/"},
+{%- else %}
+      "about": {"@type": "WebSite", "name": "Deco My Tree", "url": "https://decomytree.link/"},
+{%- endif %}
+      "isPartOf": {"@type": "WebSite", "name": {{ t.name | jsonify }}, "url": {{ "/" | absolute_url | jsonify }}}
+    }
+    </script>
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link rel="preload" href="https://fonts.googleapis.com/css?family=Open+Sans:400,700&amp;display=swap" as="style" type="text/css" crossorigin>
+    <meta name="theme-color" content="#157878">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
+    <style>
+      .page-header .project-name { font-weight: 700; }
+      .page-header .project-name a { color: inherit; text-decoration: none; }
+      .site-nav { max-width: 48rem; margin: 0 auto 1.5rem; line-height: 2; }
+      .site-nav a { display: inline-block; margin: 0 0.6rem; color: rgba(255, 255, 255, 0.85); white-space: nowrap; }
+      .site-nav a:hover, .site-nav a[aria-current="page"] { color: #fff; text-decoration: underline; }
+      .main-content img.shot { display: block; width: 100%; max-width: 320px; height: auto; margin: 1rem auto; }
+    </style>
+  </head>
+  <body>
+    <a id="skip-to-content" href="#content">{{ t.skip }}</a>
+
+    <header class="page-header" role="banner">
+      <p class="project-name">{% if t.home %}<a href="{{ t.home | relative_url }}">{{ t.name }}</a>{% else %}{{ t.name }}{% endif %}</p>
+      <p class="project-tagline">{{ t.tagline }}</p>
+      <nav class="site-nav" aria-label="{{ t.nav_label }}">
+{%- for item in t.links %}
+        <a href="{{ item.url | relative_url }}"{% if item.lang %} lang="{{ item.lang }}" hreflang="{{ item.lang }}"{% endif %}{% if item.url == page.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+{%- endfor %}
+      </nav>
+      {% if site.github.is_project_page %}
+        <a href="{{ site.github.repository_url }}" class="btn">{{ t.github }}</a>
+      {% endif %}
+    </header>
+
+    <main id="content" class="main-content" role="main">
+      {{ content }}
+
+      <footer class="site-footer">
+        {% if site.github.is_project_page %}
+          <span class="site-footer-owner"><a href="{{ site.github.repository_url }}">{{ site.github.repository_name }}</a> is maintained by <a href="{{ site.github.owner_url }}">{{ site.github.owner_name }}</a>.</span>
+        {% endif %}
+        <span class="site-footer-credits">This page was generated by <a href="https://pages.github.com">GitHub Pages</a>.</span>
+      </footer>
+    </main>
+  </body>
+</html>

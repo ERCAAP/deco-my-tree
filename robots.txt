@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ercaap.github.io/deco-my-tree/sitemap.xml
